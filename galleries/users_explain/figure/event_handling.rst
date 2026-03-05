@@ -78,6 +78,16 @@ Event name             Class            Description
 'axes_leave_event'     `.LocationEvent` mouse leaves an axes
 ====================== ================ ======================================
 
+For axes-specific callbacks, you can also connect to axis limit changes via
+`.Axes.callbacks.connect`:
+
+================ ============ ====================================
+Event name       Registry     Description
+================ ============ ====================================
+'xlim_changed'   `~.Axes`     x-axis view limits are changed
+'ylim_changed'   `~.Axes`     y-axis view limits are changed
+================ ============ ====================================
+
 .. note::
    When connecting to 'key_press_event' and 'key_release_event' events,
    you may encounter inconsistencies between the different user interface
